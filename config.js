@@ -1,8 +1,4 @@
 window.CEDARVIBES_LINKS = {
-  etsyProfit: "https://www.etsy.com/listing/4587540237/small-business-profit-dashboards-with",
-  etsyBudget: "https://www.etsy.com/listing/4587542679/new-favorite-budget-spreadsheet",
-  etsyMeal: "https://www.etsy.com/listing/4587550972/ze-meal-planner",
-  etsyFlagship: "https://www.etsy.com/listing/4600735315",
   walmartWedding: "#",
   walmartGifts: "#",
   amazonWedding: "#",
